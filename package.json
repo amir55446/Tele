@@ -1,0 +1,17 @@
+{
+  "name": "telegram-store-bot",
+  "version": "1.0.0",
+  "description": "بوت متجر تيليجرام",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
